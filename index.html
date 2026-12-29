@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Happy New Year 2027, Izabelle</title>
+  <meta name="description" content="A New Year 2027 surprise made with love, across the miles." />
+  <meta property="og:title" content="Happy New Year 2027, Izabelle" />
+  <meta property="og:description" content="Distance means nothing when someone means everything." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='18' r='9' fill='none' stroke='%23B08948' stroke-width='2.4'/%3E%3Cpath d='M13 5h6M16 5v3' stroke='%23B08948' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M16 18l3-4' stroke='%239E5A63' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+<body>
+
+  <canvas id="sparkle-canvas" aria-hidden="true"></canvas>
+
+  <main id="app">
+
+    <!-- ============ PAGE 0 · ENCHANTED COVER ============ -->
+    <section class="page is-active" id="page-0" aria-label="Cover">
+      <div class="page-inner cover-inner">
+        <div class="cover-motif" aria-hidden="true">
+          <svg viewBox="0 0 260 260" width="220" height="220" role="img" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#E3C88C"/>
+                <stop offset="0.5" stop-color="#B08948"/>
+                <stop offset="1" stop-color="#8F6D33"/>
+              </linearGradient>
+              <radialGradient id="dialGrad" cx="0.5" cy="0.42" r="0.75">
+                <stop offset="0" stop-color="#FFFDF8"/>
+                <stop offset="1" stop-color="#F0E6D4"/>
+              </radialGradient>
+            </defs>
+            <g class="sway" transform-origin="130 60">
+              <path d="M118 34h24" stroke="url(#goldGrad)" stroke-width="6" stroke-linecap="round"/>
+              <path d="M130 36v10" stroke="url(#goldGrad)" stroke-width="5" stroke-linecap="round"/>
+              <circle cx="130" cy="130" r="86" fill="none" stroke="url(#goldGrad)" stroke-width="7"/>
+              <circle cx="130" cy="130" r="94" fill="none" stroke="url(#goldGrad)" stroke-width="2.5" stroke-dasharray="2 7" stroke-linecap="round"/>
+              <circle cx="130" cy="130" r="72" fill="url(#dialGrad)" stroke="#C9A461" stroke-width="2"/>
+              <g stroke="#8F6D33" stroke-width="2.4" stroke-linecap="round">
+                <path d="M130 64v10"/><path d="M130 186v10"/><path d="M64 130h10"/><path d="M186 130h10"/>
+              </g>
+              <g stroke="#B08948" stroke-width="1.6" stroke-linecap="round" opacity="0.8">
+                <path d="M92 78l5 8"/><path d="M168 78l-5 8"/><path d="M92 182l5-8"/><path d="M168 182l-5-8"/>
+              </g>
+              <text x="130" y="110" text-anchor="middle" font-family="Cinzel, serif" font-size="15" letter-spacing="3" fill="#9E5A63">2027</text>
+              <path class="watch-hand-m" d="M130 130 L130 88" stroke="#3C6E71" stroke-width="3.5" stroke-linecap="round"/>
+              <path class="watch-hand-h" d="M130 130 L155 148" stroke="#9E5A63" stroke-width="4.5" stroke-linecap="round"/>
+              <circle cx="130" cy="130" r="5.5" fill="#B08948" stroke="#8F6D33" stroke-width="1.5"/>
+              <g fill="#D9B866">
+                <path class="tw-star s1" d="M212 58l3.2 8 8 3.2-8 3.2-3.2 8-3.2-8-8-3.2 8-3.2z"/>
+                <path class="tw-star s2" d="M46 84l2.4 6 6 2.4-6 2.4-2.4 6-2.4-6-6-2.4 6-2.4z" fill="#C9A461"/>
+                <path class="tw-star s3" d="M228 168l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#E3C88C"/>
+                <path class="tw-star s4" d="M30 176l1.8 4.4 4.4 1.8-4.4 1.8-1.8 4.4-1.8-4.4-4.4-1.8 4.4-1.8z" fill="#D9B866"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+
+        <p class="eyebrow reveal">A surprise made just for you</p>
+        <h1 class="cover-title reveal">Happy New Year, <em>Izabelle</em></h1>
+        <p class="cover-subtitle reveal">Distance means nothing when someone means everything.</p>
+
+        <button class="btn btn-primary reveal" id="btn-start" type="button">
+          Start Your Surprise
+          <span class="btn-arrow" aria-hidden="true">&rarr;</span>
+        </button>
+        <p class="cover-hint reveal">Five little worlds are waiting behind the clock face&hellip;</p>
+      </div>
+      <footer class="cover-footer reveal">with all my heart, for daddy's Sweet pup &mdash; always</footer>
+    </section>
+
+    <!-- ============ PAGE 1 · FOREVER LETTER ============ -->
+    <section class="page" id="page-1" aria-label="Letter" hidden>
+      <div class="page-inner letter-inner">
+        <header class="page-head">
+          <svg class="head-ornament" viewBox="0 0 120 30" aria-hidden="true">
+            <path d="M10 15h34M76 15h34" stroke="#C9A461" stroke-width="1.6" stroke-linecap="round"/>
+            <path d="M60 6l6 9-6 9-6-9z" fill="none" stroke="#B08948" stroke-width="1.8"/>
+            <circle cx="60" cy="15" r="2" fill="#9E5A63"/>
+          </svg>
+          <p class="eyebrow">Page One</p>
+          <h1 class="page-title">The Forever Letter</h1>
+        </header>
+
+        <article class="letter-card paper">
+          <p class="letter-salutation">My dearest Izabelle,</p>
+          <p>Another year has turned, and somehow I am still the luckiest person in every world &mdash; because I get to love you. Even with all the miles between us, you never once made me feel far away. You make ordinary days feel like Wonderland and quiet nights feel like candlelight.</p>
+          <p>I am so proud of us. Proud of every good-morning text that starts my day, every call that ends it too soon, and every time we chose patience and tenderness over giving up. Loving you from a distance was never the easy path &mdash; it just proved how real this is.</p>
+          <p>So here is my wish for 2027: more laughter than miles, more plans than worries, and one day soon, no distance left at all. I want every year from here on to begin with you, and I want to stay with you for all my life.</p>
+          <p>Happy New Year, my sweet pup. This one is ours.</p>
+          <p class="letter-sign">Forever yours,<br /><span>daddy</span></p>
+          <div class="wax-seal-wrap">
+            <button class="wax-seal" id="btn-wax-seal" type="button" aria-describedby="seal-hint">
+              <svg viewBox="0 0 100 100" width="92" height="92" aria-hidden="true">
+                <defs>
+                  <radialGradient id="waxGrad" cx="0.4" cy="0.35" r="0.9">
+                    <stop offset="0" stop-color="#C2737D"/>
+                    <stop offset="0.7" stop-color="#9E5A63"/>
+                    <stop offset="1" stop-color="#7C424C"/>
+                  </radialGradient>
+                </defs>
+                <path d="M50 6c14 0 20 8 28 12s16 12 16 24-8 22-16 30-14 16-28 16-26-6-34-16S0 54 0 44 14 20 22 16 36 6 50 6z" fill="url(#waxGrad)"/>
+                <path d="M50 14c11 0 16 6 23 10s13 10 13 20-7 18-13 24-11 12-23 12-20-5-27-13S8 52 8 44 12 28 18 24 39 14 50 14z" fill="none" stroke="#7C424C" stroke-width="1.6" opacity="0.7"/>
+                <text x="50" y="59" text-anchor="middle" font-family="Cinzel, serif" font-size="30" fill="#F3EBF2">I</text>
+                <path d="M34 70h32" stroke="#F3EBF2" stroke-width="2" stroke-linecap="round"/>
+              </svg>
+              <span class="wax-seal-label">Break the Seal</span>
+            </button>
+            <p class="seal-hint" id="seal-hint">Press the seal to unlock your four gift boxes</p>
+          </div>
+        </article>
+
+        <nav class="page-nav">
+          <button class="btn btn-ghost nav-back" data-goto="0" type="button">&larr; Back</button>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ============ PAGE 2 · GIFT BOXES ============ -->
+    <section class="page" id="page-2" aria-label="Gift boxes" hidden>
+      <div class="page-inner boxes-inner">
+        <header class="page-head">
+          <p class="eyebrow">Page Two</p>
+          <h1 class="page-title">Your Gift Boxes</h1>
+          <p class="page-lede">Answer each little question to unwrap what's inside.</p>
+        </header>
+
+        <div class="box-grid">
+          <button class="box-card" id="box-1" data-unlock="1" type="button" aria-expanded="false">
+            <span class="box-number">Box 01</span>
+            <span class="box-art" aria-hidden="true">
+              <svg viewBox="0 0 90 90" width="72" height="72" aria-hidden="true">
+                <circle cx="45" cy="50" r="28" fill="none" stroke="#B08948" stroke-width="4"/>
+                <circle cx="45" cy="50" r="22" fill="#FFFDF8" stroke="#C9A461" stroke-width="1.5"/>
+                <path d="M45 34v6M45 60v6M29 50h6M55 50h6" stroke="#B08948" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M45 50l7-6" stroke="#9E5A63" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M38 16h14M45 16v8" stroke="#B08948" stroke-width="4" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="box-name">The Pocket-Watch Box</span>
+            <span class="box-state">Locked &mdash; answer to open</span>
+          </button>
+
+          <button class="box-card" id="box-2" data-unlock="2" type="button" aria-expanded="false">
+            <span class="box-number">Box 02</span>
+            <span class="box-art" aria-hidden="true">
+              <svg viewBox="0 0 90 90" width="72" height="72" aria-hidden="true">
+                <path d="M30 26c-8 2-14 10-13 20 1 12 12 22 20 26 3 2 8 2 12 0 9-4 19-14 20-26 1-10-5-18-13-20-4-1-8 1-10 3-2-2-6-4-10-3z" fill="none" stroke="#3C6E71" stroke-width="3.4"/>
+                <circle cx="37" cy="40" r="2.6" fill="#9E5A63"/>
+                <circle cx="53" cy="40" r="2.6" fill="#9E5A63"/>
+                <path d="M41 50c2 2 6 2 8 0" stroke="#9E5A63" stroke-width="2.2" stroke-linecap="round" fill="none"/>
+                <path d="M25 22l-6-8M65 22l6-8" stroke="#B08948" stroke-width="2.6" stroke-linecap="round"/>
+                <path d="M22 62l-8 8M68 62l8 8" stroke="#B08948" stroke-width="2.6" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="box-name">The Owl-Post Box</span>
+            <span class="box-state">Locked &mdash; answer to open</span>
+          </button>
+
+          <button class="box-card" id="box-3" data-unlock="3" type="button" aria-expanded="false">
+            <span class="box-number">Box 03</span>
+            <span class="box-art" aria-hidden="true">
+              <svg viewBox="0 0 90 90" width="72" height="72" aria-hidden="true">
+                <path d="M14 24h62l-6 14H20z" fill="none" stroke="#B08948" stroke-width="3.4" stroke-linejoin="round"/>
+                <path d="M20 38h50v30a6 6 0 0 1-6 6H26a6 6 0 0 1-6-6z" fill="#FFFDF8" stroke="#C9A461" stroke-width="2.6"/>
+                <path d="M45 24c4 5 6 8 6 12h-12c0-4 2-7 6-12z" fill="#F3EBF2" stroke="#B08948" stroke-width="2"/>
+                <path d="M31 50h28M31 58h20" stroke="#D9B866" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M62 14l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#D9B866"/>
+              </svg>
+            </span>
+            <span class="box-name">Dreams &amp; Reflections</span>
+            <span class="box-state">Locked &mdash; answer to open</span>
+          </button>
+
+          <button class="box-card" id="box-4" data-unlock="4" type="button" aria-expanded="false">
+            <span class="box-number">Box 04</span>
+            <span class="box-art" aria-hidden="true">
+              <svg viewBox="0 0 90 90" width="72" height="72" aria-hidden="true">
+                <rect x="18" y="30" width="54" height="42" rx="4" fill="#FFFDF8" stroke="#C9A461" stroke-width="2.6"/>
+                <path d="M14 30l31-14 31 14z" fill="#F3EBF2" stroke="#B08948" stroke-width="3" stroke-linejoin="round"/>
+                <path d="M30 44h30M30 52h30M30 60h18" stroke="#9E5A63" stroke-width="2.4" stroke-linecap="round"/>
+                <path d="M58 62l4 6 7 1-5 5 1 7-7-3-7 3 1-7-5-5 7-1z" fill="#D9B866"/>
+              </svg>
+            </span>
+            <span class="box-name">Our 2027 Resolutions</span>
+            <span class="box-state">Locked &mdash; answer to open</span>
+          </button>
+        </div>
+
+        <nav class="page-nav">
+          <button class="btn btn-ghost nav-back" data-goto="1" type="button">&larr; Back to the Letter</button>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ============ PAGE 3 · BOX 1 POCKET-WATCH ============ -->
+    <section class="page" id="page-3" aria-label="Pocket-watch box" hidden>
+      <div class="page-inner gift-inner">
+        <header class="page-head">
+          <p class="eyebrow">Box 01</p>
+          <h1 class="page-title">The Pocket-Watch Box</h1>
+        </header>
+
+        <div class="gate paper" id="gate-1">
+          <p class="gate-question">&ldquo;If we had zero distance right now, what's the very first thing we'd do?&rdquo;</p>
+          <div class="choice-list" role="group" aria-label="Question one choices">
+            <button class="choice" data-choice="A long, tight hug that makes up for every mile" type="button">A long tight hug</button>
+            <button class="choice" data-choice="A late-night drive with our playlist on repeat" type="button">Late-night drive &amp; music</button>
+            <button class="choice" data-choice="Cuddled up under one blanket, watching a movie" type="button">Cuddle and watch a movie</button>
+          </div>
+          <form class="free-answer" id="form-1">
+            <label class="field-label" for="answer-1">or whisper your own answer&hellip;</label>
+            <input class="text-answer" id="answer-1" type="text" autocomplete="off" maxlength="140" placeholder="tell me in your own words" />
+            <button class="btn btn-primary" type="submit">Unlock the Box</button>
+          </form>
+        </div>
+
+        <div class="reward hidden" id="reward-1">
+          <div class="watch-keepsake" aria-hidden="true">
+            <svg viewBox="0 0 220 220" width="180" height="180" role="img" aria-hidden="true">
+              <defs>
+                <linearGradient id="goldGrad2" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#E3C88C"/><stop offset="1" stop-color="#8F6D33"/>
+                </linearGradient>
+                <radialGradient id="dialGrad2" cx="0.5" cy="0.42" r="0.8">
+                  <stop offset="0" stop-color="#FFFDF8"/><stop offset="1" stop-color="#EFE4CF"/>
+                </radialGradient>
+              </defs>
+              <g transform-origin="110 50">
+                <path d="M98 26h24" stroke="url(#goldGrad2)" stroke-width="6" stroke-linecap="round"/>
+                <path d="M110 28v8" stroke="url(#goldGrad2)" stroke-width="5" stroke-linecap="round"/>
+                <circle cx="110" cy="110" r="74" fill="none" stroke="url(#goldGrad2)" stroke-width="6"/>
+                <circle cx="110" cy="110" r="62" fill="url(#dialGrad2)" stroke="#C9A461" stroke-width="1.6"/>
+                <g stroke="#8F6D33" stroke-width="2" stroke-linecap="round">
+                  <path d="M110 46v9"/><path d="M110 165v9"/><path d="M46 110h9"/><path d="M165 110h9"/>
+                </g>
+                <text x="110" y="92" text-anchor="middle" font-family="Cinzel, serif" font-size="13" letter-spacing="2" fill="#9E5A63">2027</text>
+                <path d="M110 110 L110 70" stroke="#3C6E71" stroke-width="3" stroke-linecap="round" transform-origin="110 110" class="hand-minute"/>
+                <path d="M110 110 L132 126" stroke="#9E5A63" stroke-width="4" stroke-linecap="round" transform-origin="110 110" class="hand-hour"/>
+                <circle cx="110" cy="110" r="5" fill="#B08948" stroke="#8F6D33" stroke-width="1.4"/>
+              </g>
+            </svg>
+          </div>
+          <div class="note-card paper">
+            <p class="note-title">A note from the watchmaker's heart</p>
+            <p class="note-body" id="reward-1-echo"></p>
+            <p class="note-body">Every mile between us is just one more tick of this watch &mdash; and every tick brings us closer to the moment it stops mattering. When 2027 hands us zero distance, I'm holding you so tight the world goes quiet.</p>
+            <p class="note-sign">forever counting down with you, <span>daddy</span></p>
+          </div>
+          <div class="player-wrap">
+            <button class="btn btn-music" id="btn-music" type="button" aria-pressed="false">
+              <span class="music-icon" aria-hidden="true">&#9835;</span>
+              <span class="music-label">Play our song</span>
+            </button>
+            <p class="player-hint" id="player-hint">izaa-new-year.mp3</p>
+          </div>
+          <nav class="page-nav">
+            <button class="btn btn-ghost nav-back" data-goto="2" type="button">&larr; All Boxes</button>
+            <button class="btn btn-primary" data-goto="4" type="button">Next Box &rarr;</button>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PAGE 4 · BOX 2 OWL-POST ============ -->
+    <section class="page" id="page-4" aria-label="Owl-post box" hidden>
+      <div class="page-inner gift-inner">
+        <header class="page-head">
+          <p class="eyebrow">Box 02</p>
+          <h1 class="page-title">The Owl-Post Box</h1>
+        </header>
+
+        <div class="gate paper" id="gate-2">
+          <p class="gate-question">&ldquo;Be honest &mdash; who misses the other person more during the day?&rdquo;</p>
+          <div class="choice-list" role="group" aria-label="Question two choices">
+            <button class="choice" data-choice="you" type="button">Definitely me</button>
+            <button class="choice" data-choice="me" type="button">Obviously you</button>
+            <button class="choice" data-choice="tie" type="button">Okay, it's a tie</button>
+          </div>
+        </div>
+
+        <div class="reward hidden" id="reward-2">
+          <p class="deck-lede" id="deck-lede">A deck of reasons, delivered by owl.</p>
+          <div class="card-deck-wrap">
+            <div class="reason-card paper" id="reason-card" role="group" aria-live="polite">
+              <p class="reason-count" id="reason-count"></p>
+              <p class="reason-text" id="reason-text"></p>
+              <svg class="reason-ornament" viewBox="0 0 120 22" aria-hidden="true">
+                <path d="M8 11h42M70 11h42" stroke="#C9A461" stroke-width="1.4" stroke-linecap="round"/>
+                <path d="M60 4l4 7-4 7-4-7z" fill="none" stroke="#B08948" stroke-width="1.6"/>
+              </svg>
+              <button class="btn btn-primary" id="btn-next-reason" type="button">Next Reason</button>
+              <p class="deck-progress-dots" id="deck-dots" aria-hidden="true"></p>
+            </div>
+          </div>
+          <nav class="page-nav">
+            <button class="btn btn-ghost nav-back" data-goto="2" type="button">&larr; All Boxes</button>
+            <button class="btn btn-primary" data-goto="5" type="button">Next Box &rarr;</button>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PAGE 5 · BOX 3 QUIZ ============ -->
+    <section class="page" id="page-5" aria-label="Dreams and reflections quiz" hidden>
+      <div class="page-inner gift-inner">
+        <header class="page-head">
+          <p class="eyebrow">Box 03</p>
+          <h1 class="page-title">Dreams &amp; Reflections</h1>
+          <p class="page-lede">Four gentle questions. Answer with your heart.</p>
+        </header>
+
+        <div class="quiz-wrap paper" id="quiz-wrap">
+          <div class="quiz-progress" id="quiz-progress" aria-hidden="true"></div>
+          <p class="quiz-step-label" id="quiz-step-label"></p>
+          <p class="quiz-question" id="quiz-question"></p>
+          <form class="quiz-form" id="quiz-form">
+            <label class="field-label" for="quiz-answer">your answer</label>
+            <textarea class="text-answer quiz-textarea" id="quiz-answer" rows="3" maxlength="300" placeholder="write it here, love&hellip;"></textarea>
+            <div class="quiz-choices" id="quiz-choices"></div>
+            <div class="quiz-nav">
+              <button class="btn btn-ghost" id="btn-quiz-back" type="button" hidden>&larr; Previous</button>
+              <button class="btn btn-primary" id="btn-quiz-next" type="submit">Next &rarr;</button>
+            </div>
+          </form>
+        </div>
+
+        <div class="vibe-result hidden" id="vibe-result">
+          <div class="vibe-card paper">
+            <p class="eyebrow">Her 2027</p>
+            <h2 class="vibe-title">Izabel's 2027 Vibe</h2>
+            <svg class="vibe-ornament" viewBox="0 0 160 24" aria-hidden="true">
+              <path d="M10 12h50M100 12h50" stroke="#C9A461" stroke-width="1.5" stroke-linecap="round"/>
+              <path d="M80 4l6 8-6 8-6-8z" fill="none" stroke="#B08948" stroke-width="1.8"/>
+              <circle cx="80" cy="12" r="2" fill="#9E5A63"/>
+            </svg>
+            <ul class="vibe-list" id="vibe-list"></ul>
+            <p class="vibe-epilogue" id="vibe-epilogue"></p>
+            <p class="vibe-screenshot-hint">Screenshot this card and keep it for 2027.</p>
+          </div>
+          <nav class="page-nav">
+            <button class="btn btn-ghost nav-back" data-goto="2" type="button">&larr; All Boxes</button>
+            <button class="btn btn-primary" data-goto="6" type="button">Final Box &rarr;</button>
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PAGE 6 · BOX 4 RESOLUTIONS & FINALE ============ -->
+    <section class="page" id="page-6" aria-label="Resolutions and finale" hidden>
+      <div class="page-inner gift-inner">
+        <header class="page-head">
+          <p class="eyebrow">Box 04 &middot; Finale</p>
+          <h1 class="page-title">Our 2027 Couple Resolutions</h1>
+          <p class="page-lede">Check each promise to seal it in wax.</p>
+        </header>
+
+        <div class="resolution-list paper" id="resolution-list"></div>
+
+        <div class="finale hidden" id="finale">
+          <div class="finale-stamp" aria-hidden="true">
+            <svg viewBox="0 0 120 120" width="120" height="120" role="img" aria-hidden="true">
+              <defs>
+                <radialGradient id="waxGrad2" cx="0.4" cy="0.35" r="0.9">
+                  <stop offset="0" stop-color="#C2737D"/><stop offset="0.7" stop-color="#9E5A63"/><stop offset="1" stop-color="#7C424C"/>
+                </radialGradient>
+              </defs>
+              <path d="M60 8c17 0 24 10 34 15s20 15 20 29-10 27-20 37-17 20-34 20-31-8-41-20S0 66 0 54 17 26 27 21 43 8 60 8z" fill="url(#waxGrad2)" transform="translate(0 2)"/>
+              <text x="60" y="70" text-anchor="middle" font-family="Cinzel, serif" font-size="34" fill="#F3EBF2">27</text>
+              <path d="M38 84h44" stroke="#F3EBF2" stroke-width="2.4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h2 class="finale-title">Sealed &amp; Sworn</h2>
+          <p class="finale-body">Five promises, one wax stamp, and a whole year ahead of us. Whatever 2027 brings, it finds us side by side &mdash; counting down the miles until there are none left.</p>
+          <p class="finale-sign">I love you, Izabelle. Happy New Year. <span>&mdash; daddy</span></p>
+          <div class="finale-actions">
+            <button class="btn btn-music" id="btn-music-2" type="button" aria-pressed="false">
+              <span class="music-icon" aria-hidden="true">&#9835;</span>
+              <span class="music-label">Play our song</span>
+            </button>
+            <button class="btn btn-primary" id="btn-replay" type="button">Replay from Start</button>
+          </div>
+        </div>
+
+        <nav class="page-nav">
+          <button class="btn btn-ghost nav-back" data-goto="2" type="button">&larr; All Boxes</button>
+        </nav>
+      </div>
+    </section>
+
+  </main>
+
+  <audio id="song" src="./izaa-new-year.mp3" preload="none" loop></audio>
+  <script src="./app.js"></script>
+</body>
+</html>
